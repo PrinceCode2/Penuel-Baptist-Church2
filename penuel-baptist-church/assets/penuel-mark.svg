@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">Penuel Baptist Church mark</title>
+  <desc id="desc">A simple cross framed by an arch and rising path.</desc>
+  <rect width="160" height="160" rx="34" fill="#FBF5DD"/>
+  <path d="M31 121V72c0-29 21-51 49-51s49 22 49 51v49" fill="none" stroke="#306D29" stroke-width="9" stroke-linecap="round"/>
+  <path d="M80 43v61M58 66h44" fill="none" stroke="#0D530E" stroke-width="9" stroke-linecap="round"/>
+  <path d="M39 122c15-18 31-27 41-27s26 9 41 27" fill="none" stroke="#E7E1B1" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="80" cy="122" r="7" fill="#306D29"/>
+</svg>
